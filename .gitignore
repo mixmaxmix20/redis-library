@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Środowiska wirtualne
+.venv/
+venv/
+
+# Pliki eksportowane przy zamknięciu dnia
+*.csv
+
+# Zrzuty bazy Redis
+dump.rdb
+appendonlydir/
+
+# Konfiguracja lokalna
+.env
+.vscode/
+.idea/
